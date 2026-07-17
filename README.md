@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <img src="<img width="666" height="443" alt="image" src="https://github.com/user-attachments/assets/24ef7a89-e7bc-49e7-a86f-4b201b81bae2" />
-" alt="Walmart Sales Dashboard" width="100%">
+  <<img width="666" height="443" alt="image" src="https://github.com/user-attachments/assets/ed875891-28cd-4aad-970e-0aaecb9c524b" />
+>
 </p>
 
 <hr>
